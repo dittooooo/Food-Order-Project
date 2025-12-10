@@ -108,8 +108,3 @@ backend/
  ├── package.json
  └── package-lock.json
 ```
-
-## 作者（Contact）
-
-GitHub: https://github.com/dittooooo
-Email: j5267812@gmail.com
